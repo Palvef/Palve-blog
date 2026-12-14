@@ -626,6 +626,11 @@ a.back_to_top:hover span {
 }
 
 @media print, screen and (max-width: 680px) {
+  .markdown :not(pre) > code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
   .nav_container {
     position: relative;
     z-index: 999;
